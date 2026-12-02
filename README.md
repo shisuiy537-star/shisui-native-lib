@@ -1,0 +1,2 @@
+# shisui-native-lib
+ampogiko
